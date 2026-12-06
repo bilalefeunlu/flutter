@@ -18,6 +18,7 @@
 | Proje | Açıklama | Öne Çıkan Özellikler | Klasör |
 |---|---|---|---|
 | **QR Scanner** | Minimalist ve modern QR kod tarayıcı | Canlı kamera & galeri tarama, tarih gruplu geçmiş, favoriler, çoklu silme, güvenli link önizleme | [`qr-scanner/`](qr-scanner/) |
+| **Bilet Takip** | Çevrimdışı bilet satış, referans ve müşteri analiz uygulaması | SQLite depolama, KPI & cinsiyet grafiği, müşteri/referans analizi, CSV dışa aktarma | [`bilet_takip/`](bilet_takip/) |
 
 ---
 
