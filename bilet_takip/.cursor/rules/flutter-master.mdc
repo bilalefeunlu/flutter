@@ -1,0 +1,18 @@
+﻿---
+description: Kidemli Flutter Geliştirici ve Modern UI/UX Kurallari
+globs: lib/**/*.dart
+alwaysApply: true
+---
+
+# Flutter & Dart Mimari Kurallari
+- En guncel Flutter ve Dart 3+ standartlarini, null-safety ve const constructor yapisini kullan.
+- Temiz ve moduler bir klasor yapisi (models, repositories, providers, screens, widgets) olustur.
+- Kod icinde asla sahte/yarim birakilmis TODO yorumlari birakma, tum fonksiyonlari eksiksiz yaz.
+- Hata yonetimi (try-catch) ve kullanici geri bildirimlerini (SnackBar) her isleme ekle.
+
+# Modern UI/UX Tasarim Standartlari
+- Tema: Koyu ve Acik tema uyumlu, modern Fintech/Dashboard estetiğinde Material 3 tasarim kullan.
+- Renkler: Sabit renk kodlari yerine her zaman Theme.of(context).colorScheme ve textTheme kullan.
+- Kartlar ve Bosluklar: 4'un katlari olan tutarli bosluklar (8, 12, 16, 24) ve BorderRadius.circular(16) kullan. Agir golgeler yerine ince kenarliklar (outlineVariant) tercih et.
+- Gorsellestirme: Istatistikleri modern ozet kartlari (KPI Cards), grafikler ve renkli rozetlerle (Badge) goster.
+- Durumlar: Veri yokken ikona sahip sik bir Empty State ekrani goster.

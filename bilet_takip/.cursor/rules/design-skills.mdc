@@ -1,0 +1,26 @@
+﻿---
+description: Gelismis UI/UX Tasarim Yetenekleri (Fintech, Dashboard, Tipografi ve Renk Sistemi)
+globs: lib/**/*.dart
+alwaysApply: true
+---
+
+# Gelişmiş UI/UX Tasarım Yetenekleri
+
+## 1. Renk Paleti ve Kontrast Kuralları
+- **60-30-10 Kuralı:** Ekranın %60'ı nötr arka plan (surface), %30'u ikincil kart yüzeyi (surfaceContainerLow / surfaceContainer), %10'u ana vurgu rengi (primary) olsun.
+- **Durum Renkleri:** Ödendi/Başarılı için yumuşak zümrüt yeşili (Color(0xFF10B981)), Bekliyor/Kapora için sıcak kehribar (Color(0xFFF59E0B)), İptal/Hata için yumuşak mercan kırmızısı (Color(0xFFEF4444)) tonlarını yüzey rengiyle (withOpacity(0.12)) birleştirerek modern rozetler (Badge) oluştur.
+- **Tema Bütünlüğü:** Uygulama açılışında modern derin lacivert/mor veya zümrüt tonlarında özel bir ColorScheme.fromSeed tanımla; hem Dark Mode hem Light Mode kusursuz görünsün.
+
+## 2. Tipografi ve Sayısal Veri Hiyerarşisi
+- **Rakamlar ve Parasal Değerler:** Ciro, bilet fiyatı ve istatistiklerde mutlaka ontFeatures: [FontFeature.tabularFigures()] kullan ki sayılar hizalı dursun.
+- **Hiyerarşi:** Ana KPI rakamları büyük ve kalın (headlineMedium veya displaySmall, FontWeight.w700), açıklama etiketleri küçük ve soluk (labelMedium, onSurfaceVariant) olsun.
+
+## 3. Kart, Grafik ve Bileşen Tasarımı
+- **Bento Grid Düzeni:** Dashboard ekranındaki özet kartlarını (Toplam Ciro, Bilet Adedi, Ortalama Fiyat) asimetrik veya dengeli Bento Grid yapısında yerleştir.
+- **Yumuşak Kenarlıklar:** Kartlarda yüksek elevation kullanma; bunun yerine elevation: 0, orderRadius: BorderRadius.circular(20) ve Border.all(color: colorScheme.outlineVariant.withOpacity(0.4)) kullan.
+- **İnteraktif Grafikler:** Cinsiyet dağılımı ve satış trendlerini kuru sayılar yerine animasyonlu yatay ilerleme barları veya modern halka grafiklerle (Donut Chart) görselleştir.
+
+## 4. Mikro Etkileşimler ve Kullanılabilirlik
+- **Dokunsal Geri Bildirim:** Kayıt ekleme, silme ve ödeme durumu değiştirme işlemlerinde HapticFeedback.lightImpact() ekle.
+- **Alt Sayfa (Bottom Sheet) Formları:** Yeni bilet ekleme ekranını tam sayfa yerine üstten yuvarlatılmış, klavye açıldığında otomatik yukarı kayan şık bir showModalBottomSheet olarak tasarla.
+- **Animasyonlu Geçişler:** Liste elemanlarının ekrana gelişinde ve rakamların değişiminde AnimatedSwitcher veya yumuşak geçiş animasyonları kullan.
